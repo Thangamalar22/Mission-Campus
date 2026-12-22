@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#2d241e" />
+    <title>Mission: Campus</title>
+    <style>
+      :root {
+        --cream: #f6ecd4;
+        --cream-dark: #e6d3ad;
+        --cream-deep: #d2ba8f;
+        --ink: #2b211a;
+        --ink-soft: #544032;
+        --teal: #2d7d7d;
+        --teal-dark: #1d5757;
+        --coral: #c85a44;
+        --gold: #d99b26;
+        --green: #4c8c53;
+      }
+
+      * {
+        box-sizing: border-box;
+        -webkit-tap-highlight-color: transparent;
+        user-select: none;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #231c18;
+        font-family: "Courier New", Courier, monospace;
+        color: var(--ink);
+        touch-action: none;
+      }
+
+      #app {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background:
+          radial-gradient(circle at 50% 45%, #3a3029 0%, #1e1713 100%);
+      }
+
+      #game-container {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: block;
+        overflow: hidden;
+      }
+
+      #game-container canvas {
+        image-rendering: pixelated;
+        image-rendering: crisp-edges;
+        display: block;
+        outline: none;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+      }
+
+      /* Rotate prompt on narrow portrait phones */
+      #rotate-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        background: #231c18;
+        color: var(--cream);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 24px;
+        font-weight: bold;
+      }
+
+      @media (orientation: portrait) and (max-width: 720px) {
+        #rotate-overlay {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-container"></div>
+    </div>
+    <div id="rotate-overlay">
+      <div style="font-size: 36px; margin-bottom: 12px;">↺</div>
+      <div style="font-size: 20px; margin-bottom: 6px;">Turn your phone sideways</div>
+      <div style="font-size: 14px; color: #e6d3ad;">Mission: Campus plays best in landscape view.</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "characters": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "role": "Teen · Female",
+      "abilityId": "quick_step",
+      "abilityLabel": "+12% walk & jump agility",
+      "palette": {
+        "hair": "#3a251c",
+        "skin": "#d69c72",
+        "coat": "#c95d47",
+        "scarf": "#f2cf66",
+        "pants": "#35495e",
+        "bag": "#6c4a32",
+        "shoes": "#2b211a"
+      }
+    },
+    {
+      "id": "arjun",
+      "name": "Arjun",
+      "role": "Adult · Male",
+      "abilityId": "weather_sense",
+      "abilityLabel": "-30% rain wear on bag",
+      "palette": {
+        "hair": "#261d1a",
+        "skin": "#c5865a",
+        "coat": "#3e6f7a",
+        "scarf": "#e07a5f",
+        "pants": "#3b3532",
+        "bag": "#7d5d38",
+        "shoes": "#2a201b"
+      }
+    },
+    {
+      "id": "elena",
+      "name": "Elena",
+      "role": "Mid-Aged · Female",
+      "abilityId": "light_pack",
+      "abilityLabel": "-25% backpack weight slow",
+      "palette": {
+        "hair": "#5c3d2e",
+        "skin": "#ecc29e",
+        "coat": "#557d4f",
+        "scarf": "#f2e2b6",
+        "pants": "#414a54",
+        "bag": "#8c4a3c",
+        "shoes": "#32261e"
+      }
+    },
+    {
+      "id": "arthur",
+      "name": "Arthur",
+      "role": "Senior · Male",
+      "abilityId": "discount_pass",
+      "abilityLabel": "-20% bus & auto fares",
+      "palette": {
+        "hair": "#a6a9ad",
+        "skin": "#e0b08a",
+        "coat": "#6d597a",
+        "scarf": "#f0c563",
+        "pants": "#393e4f",
+        "bag": "#6c584c",
+        "shoes": "#261d19"
+      }
+    }
+  ]
+}

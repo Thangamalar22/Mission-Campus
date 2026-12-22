@@ -1,0 +1,141 @@
+{
+  "version": 2,
+  "gridCols": 4,
+  "gridRows": 4,
+  "maxSlots": 16,
+  "maxWeight": 10,
+  "items": [
+    {
+      "id": "student_id",
+      "name": "ID Card",
+      "weight": 0.1,
+      "slots": 1,
+      "gridW": 1,
+      "gridH": 1,
+      "useful": true,
+      "tags": ["pass", "id"],
+      "icon": "id_card",
+      "description": "Plastic photo card with a lanyard clip."
+    },
+    {
+      "id": "wallet",
+      "name": "Wallet",
+      "weight": 0.3,
+      "slots": 1,
+      "gridW": 1,
+      "gridH": 1,
+      "useful": true,
+      "tags": ["money", "fare"],
+      "icon": "wallet",
+      "description": "Folded leather wallet with fare coins and notes."
+    },
+    {
+      "id": "phone",
+      "name": "Phone",
+      "weight": 0.4,
+      "slots": 2,
+      "gridW": 1,
+      "gridH": 2,
+      "useful": true,
+      "tags": ["comms"],
+      "icon": "phone",
+      "description": "Slim touchscreen phone with a bright case."
+    },
+    {
+      "id": "charger",
+      "name": "Charger",
+      "weight": 0.5,
+      "slots": 1,
+      "gridW": 1,
+      "gridH": 1,
+      "useful": true,
+      "tags": ["power"],
+      "icon": "charger",
+      "description": "Coiled charging cable and wall plug."
+    },
+    {
+      "id": "water_bottle",
+      "name": "Water Bottle",
+      "weight": 1.4,
+      "slots": 2,
+      "gridW": 1,
+      "gridH": 2,
+      "useful": true,
+      "tags": ["energy"],
+      "icon": "bottle",
+      "description": "Metal flask filled with cool water."
+    },
+    {
+      "id": "umbrella",
+      "name": "Umbrella",
+      "weight": 1.5,
+      "slots": 3,
+      "gridW": 1,
+      "gridH": 3,
+      "useful": true,
+      "tags": ["rain_shield"],
+      "icon": "umbrella",
+      "description": "Striped folding umbrella."
+    },
+    {
+      "id": "lunch_box",
+      "name": "Lunch Box",
+      "weight": 1.8,
+      "slots": 4,
+      "gridW": 2,
+      "gridH": 2,
+      "useful": true,
+      "tags": ["energy", "food"],
+      "icon": "lunch_box",
+      "description": "Tiffin box wrapped in warm cloth."
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "weight": 2.6,
+      "slots": 4,
+      "gridW": 2,
+      "gridH": 2,
+      "useful": true,
+      "tags": ["study", "heavy"],
+      "icon": "notebook",
+      "description": "A heavy stack of hardcover books."
+    },
+    {
+      "id": "plush_bear",
+      "name": "Plush Bear",
+      "weight": 0.7,
+      "slots": 4,
+      "gridW": 2,
+      "gridH": 2,
+      "useful": false,
+      "tags": ["extra"],
+      "icon": "plush_bear",
+      "description": "Cozy stuffed bear with a tiny bowtie."
+    },
+    {
+      "id": "retro_game",
+      "name": "Handheld",
+      "weight": 0.6,
+      "slots": 2,
+      "gridW": 2,
+      "gridH": 1,
+      "useful": false,
+      "tags": ["extra"],
+      "icon": "retro_game",
+      "description": "Pocket brick game console."
+    },
+    {
+      "id": "fancy_mug",
+      "name": "Big Mug",
+      "weight": 0.9,
+      "slots": 2,
+      "gridW": 1,
+      "gridH": 2,
+      "useful": false,
+      "tags": ["extra"],
+      "icon": "fancy_mug",
+      "description": "Oversized novelty ceramic mug."
+    }
+  ]
+}

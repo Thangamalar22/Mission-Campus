@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "defaultDifficulty": "normal",
+  "difficulties": {
+    "easy": {
+      "id": "easy",
+      "label": "Easy",
+      "showWorldHints": true,
+      "homeTimerSec": 95,
+      "timeMultiplier": 1.3,
+      "startingMoney": 65,
+      "startingEnergy": 100,
+      "startingBagCondition": 100,
+      "puddleMultiplier": 0.7,
+      "rainPenaltyMultiplier": 0.55,
+      "busDelaySec": 0,
+      "boardingWindowBonusSec": 2.5,
+      "distractorCount": 1,
+      "scoreMultiplier": 1.0,
+      "onBus": {
+        "showStopNames": true,
+        "warningLeadSec": 2.6,
+        "eventCount": 4,
+        "eventForceMultiplier": 0.72,
+        "aisleCrowdCount": 1,
+        "occupiedSeatCount": 3,
+        "seatFreeChance": 1.0,
+        "rideDurationSec": 36
+      },
+      "eventStage": {
+        "waitMultiplier": 0.82,
+        "obstacleCount": 5,
+        "vehicleSpeed": 52,
+        "rainMultiplier": 0.65
+      },
+      "arrival": {
+        "mudCount": 2,
+        "searchTimeMultiplier": 0.8,
+        "noIdTimeMultiplier": 0.75
+      }
+    },
+    "normal": {
+      "id": "normal",
+      "label": "Normal",
+      "showWorldHints": false,
+      "homeTimerSec": 75,
+      "timeMultiplier": 1.0,
+      "startingMoney": 45,
+      "startingEnergy": 95,
+      "startingBagCondition": 100,
+      "puddleMultiplier": 1.0,
+      "rainPenaltyMultiplier": 1.0,
+      "busDelaySec": 2,
+      "boardingWindowBonusSec": 0,
+      "distractorCount": 2,
+      "scoreMultiplier": 1.25,
+      "onBus": {
+        "showStopNames": false,
+        "warningLeadSec": 1.65,
+        "eventCount": 5,
+        "eventForceMultiplier": 1.0,
+        "aisleCrowdCount": 2,
+        "occupiedSeatCount": 4,
+        "seatFreeChance": 0.9,
+        "rideDurationSec": 36
+      },
+      "eventStage": {
+        "waitMultiplier": 1.0,
+        "obstacleCount": 7,
+        "vehicleSpeed": 68,
+        "rainMultiplier": 1.0
+      },
+      "arrival": {
+        "mudCount": 4,
+        "searchTimeMultiplier": 1.0,
+        "noIdTimeMultiplier": 1.0
+      }
+    },
+    "hard": {
+      "id": "hard",
+      "label": "Hard",
+      "showWorldHints": false,
+      "homeTimerSec": 58,
+      "timeMultiplier": 0.85,
+      "startingMoney": 35,
+      "startingEnergy": 85,
+      "startingBagCondition": 90,
+      "puddleMultiplier": 1.25,
+      "rainPenaltyMultiplier": 1.35,
+      "busDelaySec": 4,
+      "boardingWindowBonusSec": -1.2,
+      "distractorCount": 3,
+      "scoreMultiplier": 1.6,
+      "onBus": {
+        "showStopNames": false,
+        "warningLeadSec": 1.05,
+        "eventCount": 7,
+        "eventForceMultiplier": 1.25,
+        "aisleCrowdCount": 3,
+        "occupiedSeatCount": 5,
+        "seatFreeChance": 0.75,
+        "rideDurationSec": 38
+      },
+      "eventStage": {
+        "waitMultiplier": 1.22,
+        "obstacleCount": 9,
+        "vehicleSpeed": 82,
+        "rainMultiplier": 1.3
+      },
+      "arrival": {
+        "mudCount": 5,
+        "searchTimeMultiplier": 1.25,
+        "noIdTimeMultiplier": 1.25
+      }
+    },
+    "expert": {
+      "id": "expert",
+      "label": "Expert",
+      "showWorldHints": false,
+      "homeTimerSec": 46,
+      "timeMultiplier": 0.72,
+      "startingMoney": 25,
+      "startingEnergy": 75,
+      "startingBagCondition": 80,
+      "puddleMultiplier": 1.5,
+      "rainPenaltyMultiplier": 1.65,
+      "busDelaySec": 6,
+      "boardingWindowBonusSec": -2.0,
+      "distractorCount": 4,
+      "scoreMultiplier": 2.0,
+      "onBus": {
+        "showStopNames": false,
+        "warningLeadSec": 0.75,
+        "eventCount": 8,
+        "eventForceMultiplier": 1.48,
+        "aisleCrowdCount": 4,
+        "occupiedSeatCount": 6,
+        "seatFreeChance": 0.65,
+        "rideDurationSec": 40
+      },
+      "eventStage": {
+        "waitMultiplier": 1.4,
+        "obstacleCount": 11,
+        "vehicleSpeed": 96,
+        "rainMultiplier": 1.55
+      },
+      "arrival": {
+        "mudCount": 7,
+        "searchTimeMultiplier": 1.45,
+        "noIdTimeMultiplier": 1.5
+      }
+    }
+  }
+}
